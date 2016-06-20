@@ -49,11 +49,19 @@ HTML5で再生するサンプルプログラムを添付しています。
     コンバータのフォルダに作成されるconfigファイルを削除すると設定が初期化されます。  
 
 ## <a name="note">ご注意  
+- SpriteStudio5の互換性設定
+  ファイル＞プロジェクトの設定＞互換性を次の様に設定してください。  
+  親子の座標変換にマトリックスを使用しない（Ver4互換）にチェックを入れる。
+  エフェクト機能を使用する場合はエフェクト機能にチェックを入れる。
+　それ以外の互換性はチェックを外す。
 
 ## <a name="limitatin">制限事項
 - SpriteStudio5で使用できるアトリビュート  
 [SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)  
 こちらのSs5converter To SSAJSONを参照してください。
+
+- エフェクト機能の制限  
+カラーブレンドが反映されないため、エフェクト内のカラー変更コマンドは使用できません。  
 
 ## <a name="inquiry">お問い合わせ
 
