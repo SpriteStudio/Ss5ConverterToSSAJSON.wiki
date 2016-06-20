@@ -7,73 +7,50 @@
 ==============================================================================
 
 ## <a name="summary">概要  
-- SsKeyBindingEditorとは  
-SpriteStudio5.6に搭載されたショートカットキーカスタマイズ機能のキー設定を行うツールです。  
-どのようなショートカットがあるのかを把握する事ができます。  
-これらを使いやすいようにカスタマイズしていただく事で作業の効率化が期待できます。  
+- Ss5ConverterToSSAJSON とは  
+SpriteStudio5のプロジェクトデータ(sspj)に含まれるアニメーションデータをSSAJsonに変換するコンバータです。  
+SSPlayer for CCHに含まれているSSAJsonコンバータはSpriteStudio4にある機能に制限されていましたが、本コンバータはインスタンスパーツ、エフェクトパーツを通常パーツのように展開して出力する事ができます。
+SSAJsonを使用したアニメーションでの表現が広がります。  
+HTML5で再生するサンプルプログラムを添付しまています。  
   
 - 免責事項  
 本ソフトウェアはベータ版であり、動作検証、評価を目的として配布しているため、何らかの不具合が含まれている可能性があることをご了承いただいた上で、ご利用いただきますようお願い致します。  
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなど、ユーザー様の責任においてご利用ください。 ベータ版を利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。
 
 ## <a name="acquisition">取得方法
-- リポジトリの Tools フォルダの下の SsKeyBindingEditor.zip が実行ファイルのアーカイブです。  
+- リポジトリの Tools フォルダの下の Ss5ConverterToSSAJSON.zip が実行ファイルのアーカイブです。  
  以下からダウンロードして下さい。  
   - Windows版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor.zip?raw=true)  
-  - Mac版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor_Mac.zip?raw=true)  
+ [ダウンロード](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/blob/master/Tools/Ss5ConverterToSSAJSON.zip?raw=true)  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
-  Windows版	：7、8.1  
+  Windows版	：8.1  
   「MSVCR110.dllがないため、プログラムが開始できません」と表示され実行できない場合は[こちらのFAQ](https://github.com/SpriteStudio/PSDtoSS/issues/11)を参照してください。  
 
-  Mac版	：10.11.1  
-  アプリケーションに入れずに解凍したフォルダのままお使いください。  
-
 ## <a name="procedure">使い方  
-- **ご注意：カスタムの設定ファイルを作るためにログインユーザー毎に一度 SpriteStudio の v5.6 以降を起動する必要があります。**
+1. Ss5ConverterGUIを実行します。  
+  - コンバートするsspjファイルを登録します。  
+    List Saveボタンでコンバートファイルリストを保存する事ができます。  
+    テキストファイルなので、直接編集する事も可能です。  
 
-1. SsKeyBindingEditorを実行しショートカットキー設定ファイルを選択します。  
-  - キー設定ファイル選択ボタンを押す  
-    SpriteStudio(v5.6以降)の起動時に作成されるSsKeyBindings.xmlを選択します。  
-    ファイルの読み込みに成功するとショートカットキー一覧が表示されます。
-    - Windowsでは以下のフォルダに作成されます。  
-      ドキュメント/SpriteStudio/  
-    - MacOSXでは以下のフォルダに作成されます。  
-      書類/SpriteStudio/  
+2. 設定  
+  - パーツが基準枠の外にある時は出力しない。  
+    基準枠の外にあるパーツは出力されません。画面サイズで作成している時に有効です。  
+  - 出力フォルダを指定する  
+    指定しない場合はsspjのフォルダにjsonファイルが出力されます。
 
-1. キー設定を編集します。  
-  同じキー設定を複数設定する事はできません。エラーメッセージを元に修正してください。  
-  - プリセットファイルを読み込むボタン  
-    ショートカットキー設定をプリセットファイルの内容に変更します。
-    適用する場合は現在の設定を保存するボタンを押してください。  
-
-1. SpriteStudioに反映させる  
-  - 現在の設定を保存するボタン  
-    設定を保存しSpriteStudioに反映させます。  
-    こちらを押さずにアプリケーションを終了すると変更が失われてしまうのでご注意ください。  
-    変更後に次回SpriteStudioを起動するとキー設定が反映されます。  
+3. コンバートする  
+  - Convert Startボタンを押す  
+    コンバートが正常に終了すると、出力フォルダまたはsspjのフォルダにjsonファイルが出力されます。  
 
 - 設定の保存  
-終了ボタンを押して終了する事でキー設定ファイルのパスが保存されます。  
+Exitボタンを押して終了する事で設定が保存されます。  
 コンバータのフォルダに作成されるconfigファイルを削除すると設定が初期化されます。  
 
-## <a name="osshortcut">OS固有の操作一覧  
-
-各OSには固有のショートカットキーが存在しており、これらと設定が同じ場合OSの操作が優先されます。  
-以下のページを参考に操作が同じにならないようにショートカットキーをカスタマイズしてください。  
-- Windows
-  [https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4](https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4)
-- Mac
-  [https://support.apple.com/ja-jp/HT201236](https://support.apple.com/ja-jp/HT201236)  
-
-
 ## <a name="note">ご注意  
-
-- ツールのフォルダにあるファイルを編集、削除しないでください。  
-  SsStringTable.ja.dat、SsStringTable.en.datはツールの起動に必要なファイルです。編集、削除をしないでください。  
+- SpriteStudio5で使用できるアトリビュート
+[SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)
 
 ## <a name="limitatin">制限事項
 - キー単体の指定が有効なのは、カテゴリが「フレームコントロールウィンドウ」などの「～ウィンドウ」固有のコマンドに限られます。  
