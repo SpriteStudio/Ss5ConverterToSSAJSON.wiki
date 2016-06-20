@@ -52,7 +52,7 @@ HTML5で再生するサンプルプログラムを添付しています。
 
 ## <a name="limitatin">制限事項
 - SpriteStudio5で使用できるアトリビュート  
-[SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)
+[SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)  
 こちらのSs5converter To SSAJSONを参照してください。
 
 ## <a name="inquiry">お問い合わせ
