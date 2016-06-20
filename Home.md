@@ -44,28 +44,23 @@ HTML5で再生するサンプルプログラムを添付しています。
   - Convert Startボタンを押す  
     コンバートが正常に終了すると、出力フォルダまたはsspjのフォルダにjsonファイルが出力されます。  
 
-- 設定の保存  
-Exitボタンを押して終了する事で設定が保存されます。  
-コンバータのフォルダに作成されるconfigファイルを削除すると設定が初期化されます。  
+4. アプリケーションの終了、設定の保存  
+  - Exitボタンを押して終了する事で設定が保存されます。  
+    コンバータのフォルダに作成されるconfigファイルを削除すると設定が初期化されます。  
 
 ## <a name="note">ご注意  
-- SpriteStudio5で使用できるアトリビュート
-[SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)
 
 ## <a name="limitatin">制限事項
-- キー単体の指定が有効なのは、カテゴリが「フレームコントロールウィンドウ」などの「～ウィンドウ」固有のコマンドに限られます。  
-  例えば「編集」カテゴリにある「コピー」に”C”キー単体を、「元に戻す」に”Z"キー単体を割り当てるようなことはできません。  
-  これらのコマンドには、Ctrl などの修飾キーを指定してください。  
-- Mac 固有の制限
-  - 修飾キーに option キー単体を指定した場合、fn キーを押しながら、もしくは、メインメニューを出した状態でないと動作しませんのでご注意ください。  
-  - テンキー(Num xxxの割り当て)は非対応となります。設定は可能ですが操作できませんのでご注意ください。  
+- SpriteStudio5で使用できるアトリビュート  
+[SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)
+こちらのSs5converter To SSAJSONを参照してください。
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SsKeyBindingEditor/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
-<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
+### <a href="https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
+<a href="https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
 ### 質問、不具合、要望を投稿する方法
@@ -79,12 +74,12 @@ Exitボタンを押して終了する事で設定が保存されます。
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/SsKeyBindingEditor/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+  - <a href="https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
   - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SsKeyBindingEditor]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[Ss5ConverterToSSAJSON]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
