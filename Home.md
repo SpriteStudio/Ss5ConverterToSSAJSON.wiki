@@ -67,6 +67,10 @@ Firefoxで動作する事を確認しています。
 [SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)  
 こちらのSs5converter To SSAJSONを参照してください。
 
+- パーツ名の取得について  
+インスタンスパーツの展開されたパーツは全てパーツ名が"instance"となります。  
+エフェクトパーツの展開されたパーツは全てパーツ名が"effect"となります。  
+
 - インスタンス機能の制限  
 全て通常パーツとして展開するため、インスタンスパーツを動的に差し替える様な事はできません。  
 インスタンスアトリビュートの独立動作は使用できません。  
