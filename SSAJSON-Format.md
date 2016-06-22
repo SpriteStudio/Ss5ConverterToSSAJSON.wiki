@@ -6,14 +6,14 @@
 
 ### About anime data
 ```
-	images		sspj内で使用しているテクスチャ名
-	name		ssae名_モーション名
-	fps		アニメーションの再生FPS
-	CanvasWidth	基準枠の幅
+	images			sspj内で使用しているテクスチャ名
+	name			ssae名_モーション名
+	fps				アニメーションの再生FPS
+	CanvasWidth		基準枠の幅
 	CanvasHeight	基準枠の高さ
-	MarginWidth	基準枠の原点X
+	MarginWidth		基準枠の原点X
 	MarginHeight	基準枠の原点Y
-	parts		アニメーションに含まれるパーツ名
+	parts			アニメーションに含まれるパーツ名
 ```
 
 ### About frame data
