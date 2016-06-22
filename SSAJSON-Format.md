@@ -3,6 +3,7 @@
 ----
 
 - SSAJSONのデータフォーマット  
+
 ### About anime data
 ```
 	images		sspj内で使用しているテクスチャ名
