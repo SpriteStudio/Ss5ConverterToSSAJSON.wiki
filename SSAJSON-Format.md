@@ -5,6 +5,14 @@
 - SSAJSONのデータフォーマット
 ### About anime data
 ```
+	images		sspj内で使用しているテクスチャ名
+	name		ssae名_モーション名
+	fps		アニメーションの再生FPS
+	CanvasWidth	基準枠の幅
+	CanvasHeight	基準枠の高さ
+	MarginWidth	基準枠の原点X
+	MarginHeight	基準枠の原点Y
+	parts		アニメーションに含まれるパーツ名
 ```
 
 ### About frame data
@@ -21,14 +29,12 @@
 	Float	angle (=Z axis rotation)
 	Float	scale-X
 	Float	scale-Y
-	// Followings are omittable parameters. 
 	Int		pivot offset-X		default=0
 	Int		pivot offset-Y		default=0
 	Int		flip-H				defalut=false
 	Int		flip-V				defalut=false
 	Float	opacity				default=1.0
 	Int		alpha blend type	default=mix
-	// Vertex deformation value means pixel unit offset for each vertex. default=0
 	Int		vertex deformation-LeftTop-X
 	Int		vertex deformation-LeftTop-Y
 	Int		vertex deformation-RightTop-X
