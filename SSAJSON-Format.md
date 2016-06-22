@@ -2,8 +2,10 @@
   
 ----
 
-- SSP for HTML5 (.json)
- `SsToHtml5 -i NewAnimation_anime_1.ssax --json`
+- SSAJSONのデータフォーマット
+### About anime data
+```
+```
 
 ### About frame data
 
