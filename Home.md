@@ -55,6 +55,8 @@ sampleフォルダにHTML5で再生するサンプルプログラムが含まれ
 こちらを参考にしてください。  
 Firefoxで動作する事を確認しています。  
 
+[出力されるSSAJSONのフォーマットはこちらを参照してください。](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/wiki/SSAJSON-Format)  
+
 ## <a name="note">ご注意  
 - SpriteStudio5の互換性設定  
   ファイル＞プロジェクトの設定＞互換性を次の様に設定してください。  
