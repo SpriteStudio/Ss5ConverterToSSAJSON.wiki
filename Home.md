@@ -35,6 +35,12 @@ HTML5で再生するサンプルプログラムを添付しています。
     テキストファイルなので、直接編集する事も可能です。  
 
 2. 設定  
+  - SpriteStudio5の互換性設定  
+    ファイル＞プロジェクトの設定＞互換性を次の様に設定してください。  
+    - 親子の座標変換にマトリックスを使用しない（Ver4互換）にチェックを入れる。  
+    - エフェクト機能を使用する場合はエフェクト機能にチェックを入れる。  
+    - それ以外の互換性はチェックを外す。  
+
   - パーツが基準枠の外にある時は出力しない。  
     基準枠の外にあるパーツは出力されません。画面サイズで作成している時に有効です。  
   - 出力フォルダを指定する  
@@ -58,14 +64,9 @@ Firefoxで動作する事を確認しています。
 [出力されるSSAJSONのフォーマットはこちらを参照してください。](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/wiki/SSAJSON-Format)  
 
 ## <a name="note">ご注意  
-- SpriteStudio5の互換性設定  
-  ファイル＞プロジェクトの設定＞互換性を次の様に設定してください。  
-  - 親子の座標変換にマトリックスを使用しない（Ver4互換）にチェックを入れる。  
-  - エフェクト機能を使用する場合はエフェクト機能にチェックを入れる。  
-  - それ以外の互換性はチェックを外す。  
 
 ## <a name="limitatin">制限事項
-- SpriteStudio5で使用できるアトリビュート  
+- SSAJSONで使用できるアトリビュートの一覧はこちらです  
 [SDK/プレイヤーとの互換性の比較表（Google Document)](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/edit#gid=957117457)  
 こちらのSs5converter To SSAJSONを参照してください。
 
