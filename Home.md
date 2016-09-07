@@ -9,7 +9,7 @@
 ## <a name="summary">概要  
 - Ss5ConverterToSSAJSON とは  
 SpriteStudio5のプロジェクトデータ(sspj)に含まれるアニメーションデータをSSAJSONに変換するコンバータです。  
-SSPlayer for CCHに含まれているSSAJSONコンバータはSpriteStudio4にある機能に制限されていましたが、本コンバータはインスタンスパーツ、エフェクトパーツを通常パーツのように展開して出力する事ができます。
+SSPlayer for CCHに含まれているSSAJSONコンバータはSpriteStudio 4にある機能に制限されていましたが、本コンバータはインスタンスパーツ、エフェクトパーツを通常パーツのように展開して出力する事ができます。
 SSAJSONを使用したアニメーションでの表現が広がります。  
 HTML5で再生するサンプルプログラムを添付しています。  
   
@@ -22,6 +22,7 @@ HTML5で再生するサンプルプログラムを添付しています。
  以下からダウンロードして下さい。  
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/blob/master/Tools/Ss5ConverterToSSAJSON.zip?raw=true)  
+ [ダウンロード(サンプル付)](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/archive/master.zip)  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
