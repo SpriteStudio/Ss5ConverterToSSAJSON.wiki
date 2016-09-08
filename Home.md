@@ -19,10 +19,10 @@ HTML5で再生するサンプルプログラムを添付しています。
 
 ## <a name="acquisition">取得方法
 - リポジトリの Tools フォルダの下の Ss5ConverterToSSAJSON.zip が実行ファイルのアーカイブです。  
- 以下からダウンロードして下さい。  
+ 以下からコンバータをダウンロードして下さい。  
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/blob/master/Tools/Ss5ConverterToSSAJSON.zip?raw=true)  
- [ダウンロード(サンプル付)](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/archive/master.zip)  
+ [ダウンロード(HTML5での再生サンプル付)](https://github.com/SpriteStudio/Ss5ConverterToSSAJSON/archive/master.zip)  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
