@@ -19,22 +19,22 @@
 ### About frame data
 
 ```
-	Int		part ID パーツ名に対応するパーツID
-	Int		reference image ID テクスチャ名に対応するID
-	Int		source rect-Left テクスチャ内のセルの開始X座標
-	Int		source rect-Top テクスチャ内のセルの開始Y座標
-	Int		source rect-Width テクスチャ内のセルの幅
-	Int		source rect-Height テクスチャ内のセルの高さ
-	Float	position-X
-	Float	position-Y
-	Float	angle (=Z axis rotation)
-	Float	scale-X
-	Float	scale-Y
-	Int		pivot offset-X		default=0
-	Int		pivot offset-Y		default=0
-	Int		flip-H				defalut=false
-	Int		flip-V				defalut=false
-	Float	opacity				default=1.0
+	Int		part ID　パーツ名に対応するパーツID
+	Int		reference image ID　テクスチャ名に対応するID
+	Int		source rect-Left　テクスチャ内のセルの開始X座標
+	Int		source rect-Top　テクスチャ内のセルの開始Y座標
+	Int		source rect-Width　テクスチャ内のセルの幅
+	Int		source rect-Height　テクスチャ内のセルの高さ
+	Float	position-X　表示X座標
+	Float	position-Y　表示Y座標
+	Float	angle (=Z axis rotation)　Z回転角度
+	Float	scale-X　X拡大率
+	Float	scale-Y　Y拡大率
+	Int		pivot offset-X		default=0　原点位置X
+	Int		pivot offset-Y		default=0　原点位置Y
+	Int		flip-H				defalut=false　X反転フラグ
+	Int		flip-V				defalut=false　Y反転フラグ
+	Float	opacity				default=1.0　不透明度
 	Int		alpha blend type	default=mix
 	Int		vertex deformation-LeftTop-X
 	Int		vertex deformation-LeftTop-Y
