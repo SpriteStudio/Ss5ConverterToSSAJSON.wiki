@@ -35,29 +35,35 @@
 	Int		flip-H				defalut=false　X反転フラグ
 	Int		flip-V				defalut=false　Y反転フラグ
 	Float	opacity				default=1.0　不透明度
-	Int		alpha blend type	default=mix
-	Int		vertex deformation-LeftTop-X
-	Int		vertex deformation-LeftTop-Y
-	Int		vertex deformation-RightTop-X
-	Int		vertex deformation-RightTop-Y
-	Int		vertex deformation-LeftBottom-X
-	Int		vertex deformation-LeftBottom-Y
-	Int		vertex deformation-RightBottom-X
-	Int		vertex deformation-RightBottom-Y
+	Int		alpha blend type	default=mix　パーツのαブレンド方法
+	Int		vertex deformation-LeftTop-X　左上X頂点変形オフセット
+	Int		vertex deformation-LeftTop-Y　左上Y頂点変形オフセット
+	Int		vertex deformation-RightTop-X　右上X頂点変形オフセット
+	Int		vertex deformation-RightTop-Y　右上Y頂点変形オフセット
+	Int		vertex deformation-LeftBottom-X　左下X頂点変形オフセット
+	Int		vertex deformation-LeftBottom-Y　左下Y頂点変形オフセット
+	Int		vertex deformation-RightBottom-X　右下X頂点変形オフセット
+	Int		vertex deformation-RightBottom-Y　右下Y頂点変形オフセット
 	//Ver1.0.4 addData
-	Int		color Label		default=0
-	Int		color blend type	default=mix
-	Int		vertex color-LeftTop-RGBA
-	Int		vertex color-RightTop-RGBA
-	Int		vertex color-LeftBottom-RGBA
-	Int		vertex color-RightBottom-RGBA
-	float	vertex position-LeftTop-X
-	float	vertex position-LeftTop-Y
-	float	vertex position-RightTop-X
-	float	vertex position-RightTop-Y
-	float	vertex position-LeftBottom-X
-	float	vertex position-LeftBottom-Y
-	float	vertex position-RightBottom-X
-	float	vertex position-RightBottom-Y
+	Int		color Label		default=0　パーツのカラーラベル
+	Int		color blend type	default=mix　カラーブレンド方法
+	Int		vertex color-LeftTop-RGBA　左上頂点カラー値（※１）
+	Int		vertex color-RightTop-RGBA　右上頂点カラー値
+	Int		vertex color-LeftBottom-RGBA　左下頂点カラー値
+	Int		vertex color-RightBottom-RGBA　右下頂点カラー値
+	float	vertex position-LeftTop-X　左上頂点バッファデータX
+	float	vertex position-LeftTop-Y　左上頂点バッファデータY
+	float	vertex position-RightTop-X　右上頂点バッファデータX
+	float	vertex position-RightTop-Y　右上頂点バッファデータY
+	float	vertex position-LeftBottom-X　左下頂点バッファデータX
+	float	vertex position-LeftBottom-Y　左下頂点バッファデータY
+	float	vertex position-RightBottom-X　右下頂点バッファデータX
+	float	vertex position-RightBottom-Y　右下頂点バッファデータY
 
 ```
+・頂点カラー値について  
+カラー値は、32bitでRGBA（0xFFFFFFFF）として格納されています。 
+
+・頂点バッファデータについて  
+各アトリビュートの親子関係や頂点変形等の計算をすべて終えた最終的なスプライトの４頂点の座標が格納されています。  
+頂点データが使用できるプラットフォームであれば頂点バッファデータからスプライトの4頂点を作成する事でアニメーションを再現する事ができます。  
