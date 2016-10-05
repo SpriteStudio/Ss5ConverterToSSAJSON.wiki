@@ -19,12 +19,12 @@
 ### About frame data
 
 ```
-	Int		part ID
-	Int		reference image ID
-	Int		source rect-Left
-	Int		source rect-Top
-	Int		source rect-Width
-	Int		source rect-Height
+	Int		part ID パーツ名に対応するパーツID
+	Int		reference image ID テクスチャ名に対応するID
+	Int		source rect-Left テクスチャ内のセルの開始X座標
+	Int		source rect-Top テクスチャ内のセルの開始Y座標
+	Int		source rect-Width テクスチャ内のセルの幅
+	Int		source rect-Height テクスチャ内のセルの高さ
 	Float	position-X
 	Float	position-Y
 	Float	angle (=Z axis rotation)
@@ -51,13 +51,13 @@
 	Int		vertex color-RightTop-RGBA
 	Int		vertex color-LeftBottom-RGBA
 	Int		vertex color-RightBottom-RGBA
-	float		vertex position-LeftTop-X
-	float		vertex position-LeftTop-Y
-	float		vertex position-RightTop-X
-	float		vertex position-RightTop-Y
-	float		vertex position-LeftBottom-X
-	float		vertex position-LeftBottom-Y
-	float		vertex position-RightBottom-X
-	float		vertex position-RightBottom-Y
+	float	vertex position-LeftTop-X
+	float	vertex position-LeftTop-Y
+	float	vertex position-RightTop-X
+	float	vertex position-RightTop-Y
+	float	vertex position-LeftBottom-X
+	float	vertex position-LeftBottom-Y
+	float	vertex position-RightBottom-X
+	float	vertex position-RightBottom-Y
 
 ```
