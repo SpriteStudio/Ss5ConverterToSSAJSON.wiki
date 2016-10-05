@@ -44,4 +44,20 @@
 	Int		vertex deformation-LeftBottom-Y
 	Int		vertex deformation-RightBottom-X
 	Int		vertex deformation-RightBottom-Y
+	//Ver1.0.4 addData
+	Int		color Label		default=0
+	Int		color blend type	default=mix
+	Int		vertex color-LeftTop-RGBA
+	Int		vertex color-RightTop-RGBA
+	Int		vertex color-LeftBottom-RGBA
+	Int		vertex color-RightBottom-RGBA
+	float		vertex position-LeftTop-X
+	float		vertex position-LeftTop-Y
+	float		vertex position-RightTop-X
+	float		vertex position-RightTop-Y
+	float		vertex position-LeftBottom-X
+	float		vertex position-LeftBottom-Y
+	float		vertex position-RightBottom-X
+	float		vertex position-RightBottom-Y
+
 ```
